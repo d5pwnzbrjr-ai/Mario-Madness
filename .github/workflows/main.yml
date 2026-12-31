@@ -44,11 +44,11 @@ jobs:
           haxelib remove flixel-ui
           haxelib remove flixel-tools
           haxelib remove lime
-          haxelib install lime 8.0.2
-          haxelib install flixel 4.11.0
-          haxelib install flixel-addons 2.11.0
-          haxelib install flixel-ui 2.5.0
-          haxelib install flixel-tools 1.5.1
+          haxelib install lime
+          haxelib install flixel
+          haxelib install flixel-addons
+          haxelib install flixel-ui
+          haxelib install flixel-tools
           haxelib install hxCodec 2.6.1
           haxelib install linc_luajit
           haxelib install hscript
