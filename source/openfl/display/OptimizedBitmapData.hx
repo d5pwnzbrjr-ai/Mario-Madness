@@ -1,6 +1,6 @@
 package openfl.display;
 
-import flixel.FlxG;
+import openfl.Lib;
 import lime.graphics.Image;
 import lime.graphics.cairo.CairoImageSurface;
 import openfl.display.BitmapData;
@@ -38,7 +38,7 @@ class OptimizedBitmapData extends BitmapData {
 			readable = true;
 
 			lock();
-			getTexture(FlxG.stage.context3D);
+			getTexture(Lib.current.stage.context3D);
 			getSurface();
 
 			readable = true;
